@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AI Agent</string>
+    <string name="accessibility_desc">Служба нужна, чтобы агент мог нажимать кнопки, вводить текст и читать экран по вашему заданию.</string>
+</resources>
